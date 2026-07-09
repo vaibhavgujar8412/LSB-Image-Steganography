@@ -1,0 +1,17 @@
+# Compiled files
+a.out
+*.o
+
+# Generated files
+stego.bmp
+output.*
+decoded.*
+
+# Windows metadata
+*:Zone.Identifier
+
+# VS Code
+.vscode/
+
+# Temporary files
+*.tmp

@@ -1,0 +1,7 @@
+app
+a.out
+*.o
+*.out
+*.zip
+output.*
+stego.bmp^X
